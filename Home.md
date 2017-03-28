@@ -1,5 +1,4 @@
 Ben Shaffer and Grant Picker
-ECE387
 
 RC Car brains
 
